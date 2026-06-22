@@ -1,0 +1,243 @@
+<circuit Simu_Step_nS="1000" reactStep="55" type="simulide_0.4" Speed_sps="1000000" noLinAcc="8" Speed_per="100" animate="0">
+
+Unique  Id: TextComponent-113: 
+Circuit Id: TextComponent-113
+<item rotation="0" itemtype="TextComponent" mainComp="false" Show_id="false" Margin="5" y="-496" Fixed_Width="false" labelx="-16" circRot="0" valLabelx="0" boardPos="-1e+06,-1e+06" Border="1" Opacity="1" valLabely="0" Font="Helvetica [Cronyx]" labelrot="0" valLabRot="0" Font_Size="10" objectName="TextComponent-113" boardRot="-1e+06" circPos="0,0" id="TextComponent-113" x="-116" Text="Kaio Esdras Lopes de Souza - 14655167&#xa;Marcus Vinicius Delatore Filho - 14670216" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Led-66: 
+Circuit Id: Led-66
+<item Threshold="2.4" MaxCurrent="0.03" rotation="-90" itemtype="Led" mainComp="false" Show_id="false" y="-68" Color="2" labelx="-16" circRot="0" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Led-66" boardRot="-1e+06" circPos="0,0" id="Led-66" x="180" hflip="1" labely="-24" vflip="-1" Resistance="0.6" Grounded="false"/>
+
+Unique  Id: Resistor-65: 
+Circuit Id: Resistor-65
+<item rotation="-90" itemtype="Resistor" mainComp="false" Show_id="false" y="-116" labelx="-12" circRot="5.432309227085e-312" valLabelx="-16" boardPos="-1e+06,-1e+06" Show_res="true" valLabely="6" labelrot="0" valLabRot="0" objectName="Resistor-65" boardRot="-1e+06" circPos="0,0" id="Resistor-65" Unit=" Ω" x="180" hflip="1" labely="-20" vflip="1" Resistance="330"/>
+
+Unique  Id: Fixed Voltage-63: 
+Circuit Id: Fixed Voltage-63
+<item rotation="-90" itemtype="Fixed Voltage" mainComp="false" Voltage="1" Show_id="false" y="-84" labelx="-64" circRot="1.2697986060946165e+136" valLabelx="-16" boardPos="-1e+06,-1e+06" valLabely="8" labelrot="0" valLabRot="0" objectName="Fixed Voltage-63" boardRot="-1e+06" circPos="0,0" Show_Volt="true" id="Fixed Voltage-63" Unit=" V" x="100" Out="true" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Fixed Voltage-61: 
+Circuit Id: Fixed Voltage-61
+<item rotation="-180" itemtype="Fixed Voltage" mainComp="false" Voltage="5" Show_id="false" y="-380" labelx="-64" circRot="7.065562111249196e-304" valLabelx="7" boardPos="-1e+06,-1e+06" valLabely="10" labelrot="0" valLabRot="-180" objectName="Fixed Voltage-61" boardRot="-1e+06" circPos="0,0" Show_Volt="true" id="Fixed Voltage-61" Unit=" V" x="-80" Out="true" hflip="1" labely="-24" vflip="-1"/>
+
+Unique  Id: Node-59: 
+Circuit Id: Node-59
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-316" labelx="-16" circRot="6.365987436e-314" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-59" boardRot="-1e+06" circPos="0,0" id="Node-59" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Potentiometer-55: 
+Circuit Id: Sensor de temp.
+<item rotation="0" itemtype="Potentiometer" mainComp="false" Show_id="true" y="-380" labelx="-33" circRot="0" valLabelx="14" boardPos="-1e+06,-1e+06" Show_res="true" valLabely="-21" labelrot="0" valLabRot="0" objectName="Potentiometer-55" boardRot="-1e+06" Value_Ohm="77" circPos="0,0" id="Sensor de temp." Unit=" kΩ" x="-148" hflip="1" labely="-41" vflip="1" Resistance="1"/>
+
+Unique  Id: Node-53: 
+Circuit Id: Node-53
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-184" labelx="-16" circRot="-3.549736488211845e-135" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-53" boardRot="-1e+06" circPos="0,0" id="Node-53" x="-4" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Resistor-39: 
+Circuit Id: Resistor-23
+<item rotation="90" itemtype="Resistor" mainComp="false" Show_id="false" y="-148" labelx="-12" circRot="5.43230922677e-312" valLabelx="-16" boardPos="-1e+06,-1e+06" Show_res="true" valLabely="6" labelrot="0" valLabRot="0" objectName="Resistor-39" boardRot="-1e+06" circPos="0,0" id="Resistor-23" Unit=" kΩ" x="-4" hflip="1" labely="-20" vflip="1" Resistance="10"/>
+
+Unique  Id: Node-36: 
+Circuit Id: Node-36
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-204" labelx="-16" circRot="1.35807730621e-312" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-36" boardRot="-1e+06" circPos="0,0" id="Node-36" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Push-34: 
+Circuit Id: Start
+<item rotation="0" itemtype="Push" mainComp="false" Show_id="true" y="-180" labelx="-16" circRot="nan" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" Norm_Close="false" objectName="Push-34" boardRot="-1e+06" circPos="0,0" Poles="1" id="Start" x="-56" hflip="1" Key="" labely="-24" vflip="1"/>
+
+Unique  Id: Fixed Voltage-33: 
+Circuit Id: Fixed Voltage-33
+<item rotation="-90" itemtype="Fixed Voltage" mainComp="false" Voltage="5" Show_id="false" y="-108" labelx="-64" circRot="1.3351156151679613e-306" valLabelx="-16" boardPos="-1e+06,-1e+06" valLabely="8" labelrot="0" valLabRot="0" objectName="Fixed Voltage-33" boardRot="-1e+06" circPos="0,0" Show_Volt="true" id="Fixed Voltage-33" Unit=" V" x="-4" Out="true" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Node-31: 
+Circuit Id: Node-31
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-228" labelx="-16" circRot="0" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-31" boardRot="-1e+06" circPos="0,0" id="Node-31" x="24" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Resistor-28: 
+Circuit Id: Resistor-23
+<item rotation="90" itemtype="Resistor" mainComp="false" Show_id="false" y="-344" labelx="-12" circRot="5.43230922677e-312" valLabelx="-16" boardPos="-1e+06,-1e+06" Show_res="true" valLabely="6" labelrot="0" valLabRot="0" objectName="Resistor-28" boardRot="-1e+06" circPos="0,0" id="Resistor-23" Unit=" kΩ" x="24" hflip="1" labely="-20" vflip="1" Resistance="10"/>
+
+Unique  Id: Node-26: 
+Circuit Id: Node-26
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-276" labelx="-16" circRot="1.0236025586772652e-306" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-26" boardRot="-1e+06" circPos="0,0" id="Node-26" x="-12" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Resistor-23: 
+Circuit Id: Resistor-23
+<item rotation="90" itemtype="Resistor" mainComp="false" Show_id="false" y="-344" labelx="-12" circRot="5.43230922677e-312" valLabelx="-16" boardPos="-1e+06,-1e+06" Show_res="true" valLabely="6" labelrot="0" valLabRot="0" objectName="Resistor-23" boardRot="-1e+06" circPos="0,0" id="Resistor-23" Unit=" kΩ" x="-12" hflip="1" labely="-20" vflip="1" Resistance="10"/>
+
+Unique  Id: Fixed Voltage-22: 
+Circuit Id: Fixed Voltage-21
+<item rotation="90" itemtype="Fixed Voltage" mainComp="false" Voltage="5" Show_id="false" y="-388" labelx="-64" circRot="0" valLabelx="-16" boardPos="-1e+06,-1e+06" valLabely="8" labelrot="0" valLabRot="0" objectName="Fixed Voltage-22" boardRot="-1e+06" circPos="0,0" Show_Volt="true" id="Fixed Voltage-21" Unit=" V" x="24" Out="true" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Fixed Voltage-21: 
+Circuit Id: Fixed Voltage-21
+<item rotation="90" itemtype="Fixed Voltage" mainComp="false" Voltage="5" Show_id="false" y="-388" labelx="-64" circRot="0" valLabelx="-16" boardPos="-1e+06,-1e+06" valLabely="8" labelrot="0" valLabRot="0" objectName="Fixed Voltage-21" boardRot="-1e+06" circPos="0,0" Show_Volt="true" id="Fixed Voltage-21" Unit=" V" x="-12" Out="true" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Node-19: 
+Circuit Id: Node-19
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-228" labelx="-16" circRot="1.0236025586772652e-306" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-19" boardRot="-1e+06" circPos="0,0" id="Node-19" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Node-16: 
+Circuit Id: Node-16
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-276" labelx="-16" circRot="0" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-16" boardRot="-1e+06" circPos="0,0" id="Node-16" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Push-12: 
+Circuit Id: Botão 2
+<item rotation="0" itemtype="Push" mainComp="false" Show_id="true" y="-228" labelx="-16" circRot="nan" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" Norm_Close="false" objectName="Push-12" boardRot="-1e+06" circPos="0,0" Poles="1" id="Botão 2" x="-56" hflip="1" Key="" labely="-24" vflip="1"/>
+
+Unique  Id: Push-11: 
+Circuit Id: Botão 1
+<item rotation="0" itemtype="Push" mainComp="false" Show_id="true" y="-276" labelx="-16" circRot="nan" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" Norm_Close="false" objectName="Push-11" boardRot="-1e+06" circPos="0,0" Poles="1" id="Botão 1" x="-56" hflip="1" Key="" labely="-24" vflip="1"/>
+
+Unique  Id: Ground-9: 
+Circuit Id: Ground-9
+<item rotation="0" itemtype="Ground" mainComp="false" Show_id="false" y="-184" labelx="-16" circRot="1.35807730621e-312" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Ground-9" boardRot="-1e+06" circPos="0,0" id="Ground-9" x="-116" hflip="1" labely="8" vflip="1"/>
+
+Unique  Id: Hd44780-2: 
+Circuit Id: Hd44780-2
+<item rotation="0" itemtype="Hd44780" mainComp="false" Show_id="true" y="-372" labelx="70" circRot="0" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" Rows="2" labelrot="0" valLabRot="0" objectName="Hd44780-2" boardRot="-1e+06" circPos="0,0" id="Hd44780-2" Cols="16" x="60" hflip="1" labely="-82" vflip="1"/>
+
+Unique  Id: pic18f4550-1: 
+Circuit Id: pic18f4550-1
+<item Name="" rotation="-90" itemtype="PIC" mainComp="false" Show_id="true" y="-152" labelx="0" circRot="6.616822e-316" valLabelx="0" boardPos="-1e+06,-1e+06" Mhz="8" varList=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," valLabely="0" Program="../../Public/Documents/Mikroelektronika/mikroC PRO for PIC/Examples/Projeto2_Final_Kaio_Marcus.hex" labelrot="0" valLabRot="0" objectName="pic18f4550-1" boardRot="-1e+06" circPos="0,0" id="pic18f4550-1" Auto_Load="false" x="60" hflip="1" Logic_Symbol="false" labely="-20" vflip="1" eeprom="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0"/>
+
+Unique  Id: Node-94: 
+Circuit Id: Node-94
+<item rotation="0" itemtype="Node" mainComp="false" Show_id="false" y="-244" labelx="-16" circRot="1.0236025586772652e-306" valLabelx="0" boardPos="-1e+06,-1e+06" valLabely="0" labelrot="0" valLabRot="0" objectName="Node-94" boardRot="-1e+06" circPos="0,0" id="Node-94" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-3: 
+Circuit Id: Connector-3
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="0" pointList="132,-364,132,-324,244,-324,244,-116,212,-116,212,-144" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-95" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-3" endpinid="pic18f4550-1-RD0" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-dataPin4" id="Connector-3" x="132" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-4: 
+Circuit Id: Connector-4
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="2.0582326628837972e+183" pointList="140,-364,140,-332,236,-332,236,-124,220,-124,220,-144" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-96" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-4" endpinid="pic18f4550-1-RD1" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-dataPin5" id="Connector-4" x="140" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-5: 
+Circuit Id: Connector-5
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="0" pointList="148,-364,148,-316,220,-316,220,-208" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-97" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-5" endpinid="pic18f4550-1-RD2" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-dataPin6" id="Connector-5" x="148" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-6: 
+Circuit Id: Connector-6
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="0" pointList="156,-364,156,-308,212,-308,212,-208" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-98" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-6" endpinid="pic18f4550-1-RD3" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-dataPin7" id="Connector-6" x="156" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-7: 
+Circuit Id: Connector-7
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="0" pointList="76,-364,76,-300,172,-300,172,-208" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-99" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-7" endpinid="pic18f4550-1-RD4" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-PinRS" id="Connector-7" x="76" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-8: 
+Circuit Id: Connector-8
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="0" pointList="92,-364,92,-292,164,-292,164,-208" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-100" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-8" endpinid="pic18f4550-1-RD5" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-PinEn" id="Connector-8" x="92" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-10: 
+Circuit Id: Connector-10
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="3.460767658985927e-81" pointList="84,-364,84,-316,-116,-316" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-10" endpinid="Node-59-0" boardRot="-1e+06" circPos="0,0" startpinid="Hd44780-2-PinRW" id="Connector-10" x="84" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-13: 
+Circuit Id: Connector-13
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-208" labelx="-16" circRot="3.460767658985927e-81" pointList="124,-208,124,-276,-12,-276" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-102" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-13" endpinid="Node-26-0" boardRot="-1e+06" circPos="0,0" startpinid="pic18f4550-1-RB0" id="Connector-13" x="124" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-14: 
+Circuit Id: Connector-14
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-228" labelx="-16" circRot="nan" pointList="-40,-228,24,-228" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-103" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-14" endpinid="Node-31-0" boardRot="-1e+06" circPos="0,0" startpinid="Push-12-switch0pinN" id="Connector-14" x="-40" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-15: 
+Circuit Id: Connector-15
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-276" labelx="-16" circRot="3.460767658985927e-81" pointList="-72,-276,-116,-276" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-15" endpinid="Node-16-1" boardRot="-1e+06" circPos="0,0" startpinid="Push-11-pinP0" id="Connector-15" x="-72" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-18: 
+Circuit Id: Connector-18
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-228" labelx="-16" circRot="2.0254419194969038e+267" pointList="-72,-228,-116,-228" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-18" endpinid="Node-19-1" boardRot="-1e+06" circPos="0,0" startpinid="Push-12-pinP0" id="Connector-18" x="-72" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-20: 
+Circuit Id: Connector-20
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-228" labelx="-16" circRot="2.1182678839676356e+161" pointList="-116,-228,-116,-204" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-20" endpinid="Node-36-0" boardRot="-1e+06" circPos="0,0" startpinid="Node-19-2" id="Connector-20" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-24: 
+Circuit Id: Connector-24
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-372" labelx="-16" circRot="0" pointList="-12,-372,-12,-360" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-104" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-24" endpinid="Resistor-23-lPin" boardRot="-1e+06" circPos="0,0" startpinid="Fixed Voltage-21-outnod" id="Connector-24" x="-12" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-25: 
+Circuit Id: Connector-25
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-328" labelx="-16" circRot="0" pointList="-12,-328,-12,-276" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-102" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-25" endpinid="Node-26-1" boardRot="-1e+06" circPos="0,0" startpinid="Resistor-23-rPin" id="Connector-25" x="-12" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-27: 
+Circuit Id: Connector-27
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-276" labelx="-16" circRot="0" pointList="-12,-276,-40,-276" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-102" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-27" endpinid="Push-11-switch0pinN" boardRot="-1e+06" circPos="0,0" startpinid="Node-26-2" id="Connector-27" x="-12" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-29: 
+Circuit Id: Connector-29
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-372" labelx="-16" circRot="0" pointList="24,-372,24,-360" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-105" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-29" endpinid="Resistor-28-lPin" boardRot="-1e+06" circPos="0,0" startpinid="Fixed Voltage-22-outnod" id="Connector-29" x="24" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-30: 
+Circuit Id: Connector-30
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-328" labelx="-16" circRot="0" pointList="24,-328,24,-228" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-103" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-30" endpinid="Node-31-1" boardRot="-1e+06" circPos="0,0" startpinid="Resistor-28-rPin" id="Connector-30" x="24" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-32: 
+Circuit Id: Connector-32
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-228" labelx="-16" circRot="0" pointList="24,-228,116,-228,116,-208" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-103" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-32" endpinid="pic18f4550-1-RB1" boardRot="-1e+06" circPos="0,0" startpinid="Node-31-2" id="Connector-32" x="24" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-35: 
+Circuit Id: Connector-35
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-180" labelx="-16" circRot="0" pointList="-72,-180,-92,-180,-92,-204,-116,-204" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-35" endpinid="Node-36-1" boardRot="-1e+06" circPos="0,0" startpinid="Push-34-pinP0" id="Connector-35" x="-72" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-37: 
+Circuit Id: Connector-37
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-204" labelx="-16" circRot="0" pointList="-116,-204,-116,-200" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-37" endpinid="Ground-9-Gnd" boardRot="-1e+06" circPos="0,0" startpinid="Node-36-2" id="Connector-37" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-40: 
+Circuit Id: Connector-40
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-124" labelx="-16" circRot="0" pointList="-4,-124,-4,-132" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-106" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-40" endpinid="Resistor-39-rPin" boardRot="-1e+06" circPos="0,0" startpinid="Fixed Voltage-33-outnod" id="Connector-40" x="-4" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-51: 
+Circuit Id: Connector-51
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-180" labelx="-16" circRot="-6.718277529782389e+307" pointList="-40,-180,-40,-184,-4,-184" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-107" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-51" endpinid="Node-53-0" boardRot="-1e+06" circPos="0,0" startpinid="Push-34-switch0pinN" id="Connector-51" x="-40" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-52: 
+Circuit Id: Connector-52
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-164" labelx="-16" circRot="nan" pointList="-4,-164,-4,-184" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-107" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-52" endpinid="Node-53-1" boardRot="-1e+06" circPos="0,0" startpinid="Resistor-39-lPin" id="Connector-52" x="-4" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-54: 
+Circuit Id: Connector-54
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-184" labelx="-16" circRot="nan" pointList="-4,-184,20,-184,20,-220,108,-220,108,-208" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-107" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-54" endpinid="pic18f4550-1-RB2" boardRot="-1e+06" circPos="0,0" startpinid="Node-53-2" id="Connector-54" x="-4" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-57: 
+Circuit Id: Connector-57
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-364" labelx="-16" circRot="nan" pointList="-148,-364,-148,-68,76,-68,76,-144" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-108" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-57" endpinid="pic18f4550-1-RA0" boardRot="-1e+06" circPos="0,0" startpinid="Potentiometer-55-PinM" id="Connector-57" x="-148" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-58: 
+Circuit Id: Connector-58
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-380" labelx="-16" circRot="0" pointList="-164,-380,-164,-316,-116,-316" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-58" endpinid="Node-59-1" boardRot="-1e+06" circPos="0,0" startpinid="Potentiometer-55-PinA" id="Connector-58" x="-164" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-60: 
+Circuit Id: Connector-60
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-316" labelx="-16" circRot="0" pointList="-116,-316,-116,-276" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-60" endpinid="Node-16-0" boardRot="-1e+06" circPos="0,0" startpinid="Node-59-2" id="Connector-60" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-62: 
+Circuit Id: Connector-62
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-380" labelx="-16" circRot="0" pointList="-96,-380,-132,-380" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-109" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-62" endpinid="Potentiometer-55-PinB" boardRot="-1e+06" circPos="0,0" startpinid="Fixed Voltage-61-outnod" id="Connector-62" x="-96" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-64: 
+Circuit Id: Connector-64
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-100" labelx="-16" circRot="0" pointList="100,-100,100,-144" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-110" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-64" endpinid="pic18f4550-1-RA3" boardRot="-1e+06" circPos="0,0" startpinid="Fixed Voltage-63-outnod" id="Connector-64" x="100" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-67: 
+Circuit Id: Connector-67
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-132" labelx="-16" circRot="0" pointList="180,-132,180,-144" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-111" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-67" endpinid="pic18f4550-1-RC0" boardRot="-1e+06" circPos="0,0" startpinid="Resistor-65-rPin" id="Connector-67" x="180" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-17: 
+Circuit Id: Connector-17
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-276" labelx="-16" circRot="0" pointList="-116,-276,-116,-244" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-17" endpinid="Node-94-0" boardRot="-1e+06" circPos="0,0" startpinid="Node-16-2" id="Connector-17" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-93: 
+Circuit Id: Connector-93
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-52" labelx="-16" circRot="0" pointList="180,-52,-172,-52,-172,-244,-116,-244" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-93" endpinid="Node-94-1" boardRot="-1e+06" circPos="0,0" startpinid="Led-66-rPin" id="Connector-93" x="180" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-95: 
+Circuit Id: Connector-95
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-244" labelx="-16" circRot="0" pointList="-116,-244,-116,-228" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="Circ_eNode-101" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-95" endpinid="Node-19-0" boardRot="-1e+06" circPos="0,0" startpinid="Node-94-2" id="Connector-95" x="-116" hflip="1" labely="-24" vflip="1"/>
+
+Unique  Id: Connector-89: 
+Circuit Id: Connector-89
+<item rotation="0" itemtype="Connector" mainComp="false" Show_id="false" y="-100" labelx="-16" circRot="0" pointList="180,-100,180,-84" valLabelx="0" boardPos="-1e+06,-1e+06" enodeid="enode-89" valLabely="0" labelrot="0" valLabRot="0" objectName="Connector-89" endpinid="Led-66-lPin" boardRot="-1e+06" circPos="0,0" startpinid="Resistor-65-lPin" id="Connector-89" x="180" hflip="1" labely="-24" vflip="1"/>
+ 
+</circuit>
