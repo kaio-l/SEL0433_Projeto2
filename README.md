@@ -29,4 +29,4 @@ Durante os testes no SimulIDE, notou-se que o potenciômetro apresentou uma sens
 ![Simulação Funcionando](Projeto2_funcionando.png)
 
 **Compilação no MikroC:**
-![Código Compilado](Código_compilado.jpg)
+![Código Compilado](Codigo_compilado.png)
