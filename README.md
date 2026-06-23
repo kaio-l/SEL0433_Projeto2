@@ -1,7 +1,8 @@
 # SEL0433 - Aplicação de Microprocessadores
 ## Projeto 2: Aferidor de Temperatura de Forno Industrial
 
-**Autores:** * Kaio Esdras Lopes de Souza - 14655167
+**Autores:**
+* Kaio Esdras Lopes de Souza - 14655167
 * Marcus Vinicius Delatore Filho - 14670216
 
 ### 1. Introdução e Descrição do Projeto
